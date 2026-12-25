@@ -1,14 +1,14 @@
 {
-  "versionCode": 64,
-  "versionName": "1.9.14",
-  "url": "https:\/\/github.com\/1019188262\/wuling-update\/releases\/download\/v1.9.14\/%E4%BA%94%E8%8F%B1%E8%BD%A6%E6%8E%A7_1.9.14_vc64.apk",
-  "md5": "2d5adfeb2766cf52d78767ab0d1e6917",
-  "size": 37339981,
+  "versionCode": 65,
+  "versionName": "1.9.15",
+  "url": "https:\/\/github.com\/1019188262\/wuling-update\/releases\/download\/v1.9.15\/%E4%BA%94%E8%8F%B1%E8%BD%A6%E6%8E%A7_1.9.15_vc65.apk",
+  "md5": "7d5bff19e4d9c295490d005d4fc3b0a0",
+  "size": 37331789,
   "changelog": [
-    "## 五菱车控 1.9.14（vc64）",
-    "- 修复 GitHub Release 中 vc 版本号识别失败的问题",
-    "- 支持从 APK 附件文件名、Release 标题和 Tag 中读取版本号",
-    "- 兼容 vc64、_vc64、(vc64) 等命名格式",
-    "md5: 2d5adfeb2766cf52d78767ab0d1e6917"
+    "## 五菱车控 1.9.15（vc65）",
+    "- 检查更新弹窗不再显示更新源",
+    "- 移除「手机当更新服务器」功能及相关入口",
+    "- 修复 GitHub Release 中 vc 版本号识别失败",
+    "md5: 7d5bff19e4d9c295490d005d4fc3b0a0"
   ]
 }
