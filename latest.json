@@ -1,10 +1,10 @@
 {
-  "versionCode": 62,
-  "versionName": "1.9.12",
-  "url": "https://github.com/1019188262/wuling-update/releases/download/v1.9.12/%E4%BA%94%E8%8F%B1%E8%BD%A6%E6%8E%A7_1.9.12_vc62.apk",
-  "md5": "ae77769609f4cf6befa8ea2d1aee2700",
+  "versionCode": 63,
+  "versionName": "1.9.13",
+  "url": "https:\/\/github.com\/1019188262\/wuling-update\/releases\/download\/v1.9.13\/%E4%BA%94%E8%8F%B1%E8%BD%A6%E6%8E%A7_1.9.13_vc63.apk",
+  "md5": "8c8f1fd713abf89072c731149605b097",
   "size": 37348173,
   "changelog": [
-    "测试GitHub Releases更新源"
+    "添加检查更新"
   ]
 }
